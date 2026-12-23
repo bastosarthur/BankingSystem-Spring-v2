@@ -1,6 +1,6 @@
 # Banking System
 
-A console-based banking application developed in Java, using Hibernate ORM and PostgreSQL for data persistence. The project focuses on object-oriented programming, database integration, input validation, transaction management, and secure password storage.
+A REST banking application developed in Java, using Hibernate ORM and PostgreSQL for data persistence. The project focuses on object-oriented programming, database integration, input validation, transaction management, and secure password storage.
 
 This project was built as part of my journey toward becoming a backend developer, with an emphasis on understanding how application logic interacts with a relational database.
 
@@ -11,6 +11,8 @@ This project was built as part of my journey toward becoming a backend developer
 - Hibernate ORM 7
 - PostgreSQL
 - Jakarta Persistence (JPA)
+- Spring Core
+- Spring MVC
 - jBCrypt
 - IntelliJ IDEA
 
